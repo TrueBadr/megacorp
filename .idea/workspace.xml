@@ -16,7 +16,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b4455a9c-a3ed-4b43-9a79-f25fb8f8f7e5" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/customers/all.csv" beforeDir="false" afterPath="$PROJECT_DIR$/customers/all.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/orgs/partners.txt" beforeDir="false" afterPath="$PROJECT_DIR$/orgs/partners.txt" afterDir="false" />
     </list>
@@ -124,7 +123,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
-    "git-widget-placeholder": "add__customers",
+    "git-widget-placeholder": "main",
     "last_opened_file_path": "/home/badoora/Documents/Coding/megacorp",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
